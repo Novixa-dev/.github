@@ -1,0 +1,19 @@
+name: Feature request | طلب ميزة
+description: Suggest an improvement or a new capability.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? | ما الذي تحاول إنجازه؟
+      description: Describe the problem before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see? | ما الذي تقترحه؟
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you handle it today? | كيف تتعامل معه الآن؟

@@ -1,0 +1,34 @@
+name: Bug report | بلاغ عن خطأ
+description: Something doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be visible to anyone who can see the repository. Leave out passwords and customer data.
+        For a security problem, email info@novixa.dev instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? | ماذا حدث؟
+      description: Include what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce | خطوات إعادة المشكلة
+      placeholder: |
+        1. Open ...
+        2. Press ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device, browser and version | الجهاز والمتصفح والإصدار
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages | صور أو رسائل الخطأ
