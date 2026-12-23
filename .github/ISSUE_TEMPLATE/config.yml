@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Start a project or book a demo | ابدأ مشروعك أو احجز عرضاً
+    url: https://novixa.dev/en/contact
+    about: For quotes, guided demos and new work.
+  - name: Report a security problem | الإبلاغ عن ثغرة
+    url: https://github.com/Novixa-dev/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities by email, not in a public issue.

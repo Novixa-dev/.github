@@ -1,103 +1,61 @@
-# Novixa
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Novixa-dev/.github/main/profile/assets/novixa-banner.png" alt="Novixa — Software Engineering and Digital Products, Mukalla, Hadramout, Yemen" width="100%">
+</p>
 
-### Software Engineering & Digital Products
+<p align="center">
+  <a href="https://novixa.dev/en">Website</a> ·
+  <a href="https://novixa.dev/en/products">Products</a> ·
+  <a href="https://novixa.dev/en/work">Work</a> ·
+  <a href="https://novixa.dev/en/services">Services</a> ·
+  <a href="https://novixa.dev/en/contact">Start a project</a> ·
+  <a href="https://github.com/Novixa-dev/.github/blob/main/profile/README.ar.md">العربية</a>
+</p>
 
-**Engineered for Growth.**
+We build Arabic-first systems and websites, and keep them running after delivery.
 
-Novixa is a software engineering and digital products company building practical, scalable technology for businesses and organizations.
+Novixa (نوڤيكسا) is a software team in Mukalla, Hadramout, working with clients in Yemen and the Gulf. We build custom software, turn problems we keep meeting into reusable products, and handle deployment, hosting and maintenance.
 
-We design and engineer custom software, develop reusable digital products, and deliver business-ready solutions — from architecture and development to deployment, infrastructure, and ongoing support.
+## Products
 
-Our focus is simple: **turn real-world business challenges into reliable software and valuable digital products.**
-
-[🌐 Website](https://novixa.dev) · [🇬🇧 English](https://novixa.dev/en) · [🇸🇦 العربية](https://novixa.dev/ar) · [✉️ Contact](mailto:info@novixa.dev)
-
----
-
-## What We Do
-
-We work across the full software development lifecycle, combining engineering expertise with a product-oriented approach.
-
-- **Custom Software Engineering** — Tailored web applications, business systems, management platforms, dashboards, and APIs.
-- **Digital Product Development** — Designing, building, and evolving scalable digital products and SaaS platforms.
-- **Business Software Solutions** — Configurable software foundations for real-world business operations.
-- **System Modernization** — Improving existing applications, architectures, databases, and legacy systems.
-- **Cloud & Infrastructure** — Deployment, server configuration, hosting, and production infrastructure.
-- **Maintenance & Support** — Continuous improvements, technical support, updates, and operational reliability.
-- **Integrations & Connectivity** — APIs, third-party services, payment integrations, and business workflow connectivity.
-
-## Products & Projects
-
-We build and maintain digital products across different industries, with a focus on practical functionality, usability, and sustainable architecture.
-
-| Product | Description | |
+| Product | What it does | Status |
 |---|---|---|
-| **Novixa Aqar** | Real estate operations and property management platform. | [Explore](https://aqar-landing-page.novixa.dev/ar) |
-| **Novixa Restaurant** | Digital restaurant ordering and operational management platform. | [Live Demo](https://pizza-demo.novixa.dev) |
-| **Novixa Booking** | Appointment scheduling and booking management solution. | [Explore](https://novixa.dev/en/products) |
-| **Novixa Muhajim** | Free browser-based image resizing, compression, and conversion tool. | [Try It](https://muhajim.novixa.dev) |
-| **Novixa Pulse** | Employee feedback and operational intelligence product concept. | [Explore](https://novixa.dev/en/products) |
+| **[Novixa Aqar](https://aqar-landing-page.novixa.dev/en)** | Real estate operations for agencies: listings, viewings, leases and maintenance, with a dashboard for each of 8 roles | Available, from $500 |
+| **[Novixa Muhajim](https://muhajim.novixa.dev)** | Resizes, compresses and converts images inside the browser. Files never leave your device | Free |
+| **[Novixa Sufra](https://novixa.dev/en/products/sufra)** | Restaurant till that works fully offline, with Arabic thermal printing per kitchen station | Guided demo |
+| **[Novixa Restaurant](https://novixa.dev/en/products/restaurant)** | Online pre-ordering with timed pickup and a live kitchen display | Guided demo |
+| **[Novixa Booking](https://novixa.dev/en/products/booking)** | Appointments and staff schedules for clinics, salons and training centres | Guided demo |
+| **[Novixa Pulse](https://novixa.dev/en/products/pulse)** | Employee feedback, tracked through to resolution | Concept, not built yet |
 
-We also develop custom platforms and technology solutions for clients and organizations.
+## Selected work
 
-**Product status matters:** Not every product or concept is necessarily available as a public release. Visit our website for current availability, demonstrations, and product details.
+| Platform | What we built |
+|---|---|
+| **[Hadramout Center for Historical Studies](https://hadramout.center/ar)** | A digital archive of 1,454 items, with Arabic search that handles spelling variants and a dashboard the centre's own team edits |
+| **[Hadramout Research Center](https://hrc.novixa.dev/ar)** | A bilingual platform for Al-Ahgaff University's research centre: journal, diplomas, conferences and enquiries |
+| **[Easy Visa](https://easy-visa.novixa.dev/ar)** | Visa requests, trip booking, payments and tracking by reference number for a travel office in Mukalla |
+| **[Charitable Fund for Outstanding Students](https://bffos.novixa.dev)** | A bilingual platform covering scholarships, student housing, media and donations |
+| **[Chronoscope](https://chronoscope.novixa.dev)** | An independent Arabic smartwatch buying guide with a comparison studio and a finder |
+| **[Wajeha](https://azzan.novixa.dev)** | City shops, products and offers to browse before you visit, priced in Yemeni rial |
+| **[Hakeem Games](https://hakeem-games.novixa.dev)** | Free Arabic games for Android and the browser, with no data collection |
 
-## Engineering Principles
+[See all our work](https://novixa.dev/en/work)
 
-We believe good software is more than code. It should solve meaningful problems, remain maintainable, and support long-term growth.
+## How we work
 
-Our engineering approach is guided by:
-
-- **Business-First Engineering** — Understanding the problem before selecting the technology.
-- **Clean Architecture** — Building maintainable, modular, and well-structured systems.
-- **Scalability & Reliability** — Designing systems with future growth and operational stability in mind.
-- **Security & Data Ownership** — Prioritizing responsible data handling, access control, and transparent ownership.
-- **Arabic-First Experiences** — Giving Arabic interfaces, RTL layouts, and regional requirements proper engineering attention.
-- **Quality & Testing** — Valuing code quality, documentation, testing, and continuous improvement.
-- **Long-Term Thinking** — Building technology that can evolve with its users and businesses.
+- **Arabic comes first.** Right-to-left layout, Arabic search and Arabic printing are designed in from the start.
+- **Built for real conditions.** Offline operation, local payment methods and slow connections are requirements in our market.
+- **Tested before release.** Type checks, automated tests and accessibility checks run before changes ship.
+- **Honest status.** A concept is labelled a concept. We don't present planned features as finished ones.
 
 ## Technology
 
-We select technologies according to each project's requirements, architecture, and long-term objectives.
+**Web:** TypeScript, Next.js, React, Vue, Nuxt, Tailwind CSS<br>
+**Backend:** PHP, Laravel, Filament, Node.js, Payload CMS, Python<br>
+**Data and search:** PostgreSQL, SQLite, Redis, Meilisearch<br>
+**Delivery:** Docker, GitHub Actions, nginx, Caddy, Cloudflare, Playwright
 
-Our engineering experience spans modern web development, backend systems, databases, APIs, and cloud infrastructure.
+## Contact
 
-Some technologies used across our projects include:
+Tell us what you need built, or what has stopped working: [info@novixa.dev](mailto:info@novixa.dev) · [WhatsApp](https://wa.me/967776248526) · [Project form](https://novixa.dev/en/contact)
 
-**Frontend**
-- JavaScript / TypeScript
-- React / Next.js
-- Vue.js / Nuxt
-
-**Backend**
-- Node.js
-- PHP / Laravel
-- ASP.NET / .NET
-
-**Databases & Infrastructure**
-- PostgreSQL
-- Microsoft SQL Server
-- Docker
-- Cloud & VPS Infrastructure
-
-This is an overview of our technology experience, not a requirement that every project use the same stack.
-
-## Work With Us
-
-Whether you need a custom business system, a digital product, an existing platform modernized, or reliable deployment and maintenance, we would be glad to explore the opportunity.
-
-**Have a project or a technical challenge?**
-
-Let's build something meaningful.
-
-- Website: https://novixa.dev
-- Email: info@novixa.dev
-- GitHub: https://github.com/Novixa-dev
-
----
-
-<p align="center">
-  <strong>NOVIXA</strong><br/>
-  Software Engineering & Digital Products<br/>
-  <em>Engineered for Growth.</em>
-</p>
+Follow Novixa on [Facebook](https://www.facebook.com/profile.php?id=61594556255556) and [TikTok](https://www.tiktok.com/@novixa.dev). To report a security issue, see our [security policy](https://github.com/Novixa-dev/.github/blob/main/SECURITY.md).
