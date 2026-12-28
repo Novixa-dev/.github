@@ -50,7 +50,7 @@ Copy from this page when filling in a directory, a social profile or a proposal,
 |---|---|---|
 | Novixa Aqar | Available, from $500 | https://aqar-landing-page.novixa.dev |
 | Novixa Muhajim | Free | https://muhajim.novixa.dev |
-| Novixa Sufra | Guided demo | https://novixa.dev/en/products/sufra |
+| Novixa Sufra | Guided demo | https://serve.novixa.dev |
 | Novixa Restaurant | Guided demo | https://novixa.dev/en/products/restaurant |
 | Novixa Booking | Guided demo | https://novixa.dev/en/products/booking |
 | Novixa Pulse | Concept, not built yet | https://novixa.dev/en/products/pulse |

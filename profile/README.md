@@ -21,7 +21,7 @@ Novixa (نوڤيكسا) is a software team in Mukalla, Hadramout, working with c
 |---|---|---|
 | **[Novixa Aqar](https://aqar-landing-page.novixa.dev/en)** | Real estate operations for agencies: listings, viewings, leases and maintenance, with a dashboard for each of 8 roles | Available, from $500 |
 | **[Novixa Muhajim](https://muhajim.novixa.dev)** | Resizes, compresses and converts images inside the browser. Files never leave your device | Free |
-| **[Novixa Sufra](https://novixa.dev/en/products/sufra)** | Restaurant till that works fully offline, with Arabic thermal printing per kitchen station | Guided demo |
+| **[Novixa Sufra](https://serve.novixa.dev/en/)** | Windows restaurant till that works fully offline, with Arabic thermal printing per kitchen station and local hotspot table ordering | Guided demo |
 | **[Novixa Restaurant](https://novixa.dev/en/products/restaurant)** | Online pre-ordering with timed pickup and a live kitchen display | Guided demo |
 | **[Novixa Booking](https://novixa.dev/en/products/booking)** | Appointments and staff schedules for clinics, salons and training centres | Guided demo |
 | **[Novixa Pulse](https://novixa.dev/en/products/pulse)** | Employee feedback, tracked through to resolution | Concept, not built yet |
